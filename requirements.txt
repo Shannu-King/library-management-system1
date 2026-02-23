@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+sqlalchemy
+email-validator
+pytest
+httpx

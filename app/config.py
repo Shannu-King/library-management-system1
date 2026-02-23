@@ -1,0 +1,6 @@
+import os
+
+MAX_BORROW_LIMIT = int(os.getenv("MAX_BORROW_LIMIT", "3"))
+LOAN_PERIOD_DAYS = int(os.getenv("LOAN_PERIOD_DAYS", "14"))
+OVERDUE_FINE_PER_DAY = float(os.getenv("OVERDUE_FINE_PER_DAY", "0.50"))
+SUSPENSION_OVERDUE_THRESHOLD = int(os.getenv("SUSPENSION_OVERDUE_THRESHOLD", "3"))
